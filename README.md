@@ -97,27 +97,20 @@ flowchart TD
     G --> B
 ```
 
-## 🖥️ Project Screenshots
-
-Screenshots can be added here to demonstrate actual detection results and the available application interface.
-
-> Replace the image paths below with screenshots captured from the running project.
+##  Project Screenshots
 
 ### 1. Fire & Smoke Detection
 
-![Fire and Smoke Detection](assets/screenshots/fire-smoke-detection.png)
+<img width="532" height="752" alt="image" src="https://github.com/user-attachments/assets/88efbd90-747c-4e59-ad3d-277a063561de" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/9099bd01-a6ff-444f-8ec3-768188fe03f1" />
 
 ### 2. PPE Monitoring
-
-![PPE Monitoring](assets/screenshots/ppe-monitoring.png)
+<img width="484" height="764" alt="image" src="https://github.com/user-attachments/assets/d4edbb22-798e-49bf-b8dd-65aea5ec37df" />
+<img width="560" height="700" alt="image" src="https://github.com/user-attachments/assets/c0ccd6c7-922d-4e04-bc04-0972c90f5891" />
 
 ### 3. Restricted-Zone Monitoring
-
-![Restricted Zone Monitoring](assets/screenshots/restricted-zone.png)
-
-### 4. Application Interface
-
-![Application Interface](assets/screenshots/dashboard.png)
+<img width="480" height="744" alt="image" src="https://github.com/user-attachments/assets/da062fa2-8d77-45d7-9007-830a4e88f0a4" />
+<img width="552" height="700" alt="image" src="https://github.com/user-attachments/assets/ed417b57-d4c2-42eb-a515-19651b4331d1" />
 
 ---
 
